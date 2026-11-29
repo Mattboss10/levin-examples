@@ -24,6 +24,8 @@ Other clients that connect to remote servers:
 { "mcpServers": { "levin": { "url": "https://mcp.commandersolver.com/mcp" } } }
 ```
 
+Using Cline with a Chutes model? Step by step: [guides/cline-with-chutes.md](guides/cline-with-chutes.md).
+
 Clients that only run local servers can use a bridge:
 
 ```json
