@@ -49,6 +49,8 @@ the formula to Levin and comes back certified. Try the others too:
 ./run.sh verification/booking.c  -DOPS=10
 ```
 
+Java: a slow JBMC check in [java/](java/README.md).
+
 ## What it looks like
 
 Measured on Levin's public demo (6 solver machines), 2026-11-25. "Local" is CBMC on one
