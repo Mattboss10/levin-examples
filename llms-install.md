@@ -2,9 +2,16 @@
 
 Levin is a **remote** MCP server. There is nothing to clone, build or install, and no API key.
 
-Add this entry to the MCP settings (`cline_mcp_settings.json` in Cline: MCP Servers, Configure,
-Configure MCP Servers). Set `type` to `streamableHttp` explicitly; without it Cline uses the
-older SSE transport.
+Add this entry under `mcpServers` in Cline's MCP settings file, `cline_mcp_settings.json`,
+keeping any servers already there. You may edit the file directly; in VS Code it is usually at:
+
+- Windows: `%APPDATA%\Code\User\globalStorage\saoudrizwan.claude-dev\settings\cline_mcp_settings.json`
+- macOS: `~/Library/Application Support/Code/User/globalStorage/saoudrizwan.claude-dev/settings/cline_mcp_settings.json`
+- Linux: `~/.config/Code/User/globalStorage/saoudrizwan.claude-dev/settings/cline_mcp_settings.json`
+
+If it is elsewhere, the user can open it from Cline: MCP Servers, Configure, Configure MCP
+Servers. Set `type` to `streamableHttp` explicitly; without it Cline uses the older SSE
+transport.
 
 ```json
 {
